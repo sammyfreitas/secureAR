@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>secureAR | Segurança para a inteligência da indústria</title>
+  <meta
+    name="description"
+    content="secureAR é uma solução de segurança para smart glasses industriais, com autenticação, controle de permissões, tokenização e anonimização antes da IA."
+  />
+  <link rel="icon" href="https://img.icons8.com/ios-filled/50/00ff9c/security-configuration.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-grid"></div>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <header class="topbar">
+    <div class="container topbar-content">
+      <div class="logo">
+        <span class="logo-bracket">[</span>
+        <span class="logo-text">secureAR</span>
+        <span class="logo-bracket">]</span>
+      </div>
+
+      <nav class="nav">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#demonstracao">Demonstração</a>
+        <a href="#arquitetura">Arquitetura</a>
+        <a href="#backend">Fluxo seguro</a>
+        <a href="#cta">Saiba mais</a>
+      </nav>
+
+      <a href="#cta" class="btn btn-outline">Saiba mais</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">SEGURANÇA PARA SMART GLASSES INDUSTRIAIS</p>
+          <h1>Segurança para a inteligência da indústria</h1>
+          <p class="hero-subtitle">
+            Controle de acesso em tempo real para smart glasses industriais
+          </p>
+          <p class="hero-description">
+            O <strong>secureAR</strong> é um aplicativo APK de segurança que atua como
+            uma camada entre o operador e as informações fornecidas por sistemas de
+            inteligência artificial em ambientes industriais. Antes de qualquer dado
+            ser exibido, o sistema autentica, valida permissões, gera um token seguro
+            e protege a identidade do usuário.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#demonstracao" class="btn btn-primary">Ver demonstração</a>
+            <a href="#arquitetura" class="btn btn-ghost">Entender a arquitetura</a>
+          </div>
+
+          <div class="hero-badges">
+            <span>Autenticação em tempo real</span>
+            <span>Permissões por nível</span>
+            <span>Anonimização para IA</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="smartglass-view">
+            <div class="glass-label">Visão pelo smart glass</div>
+
+            <div class="machine-scene">
+              <div class="machine-base"></div>
+              <div class="machine-column"></div>
+              <div class="machine-arm"></div>
+              <div class="machine-drill"></div>
+              <div class="machine-console"></div>
+              <div class="machine-pipe pipe-1"></div>
+              <div class="machine-pipe pipe-2"></div>
+            </div>
+
+            <div class="hud-overlay">
+              <div class="hud-top">
+                <span>secureAR // ativo</span>
+                <span class="signal">EDGE AAA VALIDATION</span>
+              </div>
+
+              <div class="target-box"></div>
+              <div class="scan-line"></div>
+
+              <div class="floating-data data-left">
+                <small>Equipamento</small>
+                <strong>Perfuratriz PX-09</strong>
+              </div>
+
+              <div class="floating-data data-right">
+                <small>Status</small>
+                <strong>Autorizado</strong>
+              </div>
+
+              <div class="metric-panel">
+                <div class="metric-box">
+                  <small>Fluido</small>
+                  <strong id="heroFluid">56%</strong>
+                </div>
+                <div class="metric-box">
+                  <small>Desgaste</small>
+                  <strong id="heroWear">48%</strong>
+                </div>
+                <div class="metric-box">
+                  <small>Vida útil</small>
+                  <strong>72h</strong>
+                </div>
+              </div>
+
+              <div class="hud-actions">
+                <button type="button">Diagnóstico</button>
+                <button type="button">Previsão de troca</button>
+                <button type="button">Tempo de vida útil</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section id="como-funciona" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">FLUXO DE PROTEÇÃO</p>
+          <h2>Como funciona</h2>
+          <p>
+            O secureAR garante que o operador visualize apenas informações compatíveis
+            com sua identidade, permissão e contexto operacional.
+          </p>
+        </div>
+
+        <div class="steps-grid four-cols">
+          <article class="step-card">
+            <div class="step-number">01</div>
+            <h3>Reconhecimento do equipamento</h3>
+            <p>
+              O smart glass identifica o ativo industrial que está sendo visualizado,
+              relacionando o contexto da operação.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">02</div>
+            <h3>Autenticação do usuário</h3>
+            <p>
+              O operador precisa ser autenticado para provar que está autorizado a acessar
+              informações no dispositivo.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">03</div>
+            <h3>Validação de permissões</h3>
+            <p>
+              O secureAR consulta regras e perfis de acesso para saber quais dados podem
+              ser liberados para aquele usuário.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">04</div>
+            <h3>Exibição segura dos dados</h3>
+            <p>
+              Somente após a validação o sistema mostra no smart glass os dados, alertas
+              e recomendações permitidos.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMONSTRAÇÃO -->
+    <section id="demonstracao" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">DEMONSTRAÇÃO DO PRODUTO</p>
+          <h2>O que o operador e o sistema enxergam</h2>
+          <p>
+            A página apresenta a jornada visual do secureAR: autenticação, reconhecimento
+            do contexto e proteção do acesso antes da IA responder.
+          </p>
+        </div>
+
+        <div class="demo-grid">
+          <article class="demo-card">
+            <div class="demo-card-header">
+              <span>01</span>
+              <h3>Visão pelo óculos</h3>
+            </div>
+
+            <div class="glass-mini">
+              <div class="mini-machine">
+                <div class="mini-column"></div>
+                <div class="mini-arm"></div>
+                <div class="mini-drill"></div>
+              </div>
+
+              <div class="mini-hud">
+                <div class="mini-corner tl"></div>
+                <div class="mini-corner tr"></div>
+                <div class="mini-corner bl"></div>
+                <div class="mini-corner br"></div>
+
+                <div class="mini-info mini-info-top">Perfuratriz detectada</div>
+                <div class="mini-info mini-info-bottom">Fluido 56% | Desgaste 48%</div>
+              </div>
+            </div>
+
+            <p>
+              O operador olha para a máquina e o secureAR reconhece o equipamento,
+              sobrepondo dados operacionais em realidade aumentada.
+            </p>
+          </article>
+
+          <article class="demo-card">
+            <div class="demo-card-header">
+              <span>02</span>
+              <h3>Tela de autenticação</h3>
+            </div>
+
+            <div class="auth-screen">
+              <div class="auth-top">
+                <div class="auth-dot"></div>
+                <strong>secureAR Auth</strong>
+              </div>
+
+              <div class="auth-user">
+                <div class="avatar-ring">
+                  <div class="avatar-core"></div>
+                </div>
+                <h4>Operador identificado</h4>
+                <p>ID: OP-24591</p>
+              </div>
+
+              <div class="auth-status-list">
+                <div class="auth-item success">Biometria facial validada</div>
+                <div class="auth-item success">Dispositivo confiável</div>
+                <div class="auth-item pending">Verificando permissões...</div>
+              </div>
+            </div>
+
+            <p>
+              Antes de exibir qualquer informação crítica, o sistema autentica o usuário e
+              confirma que o dispositivo está autorizado.
+            </p>
+          </article>
+
+          <article class="demo-card">
+            <div class="demo-card-header">
+              <span>03</span>
+              <h3>Fluxo do backend seguro</h3>
+            </div>
+
+            <div class="backend-screen">
+              <div class="backend-line ok">[OK] Usuário autenticado</div>
+              <div class="backend-line ok">[OK] Equipamento identificado: PX-09</div>
+              <div class="backend-line ok">[OK] Perfil: Operação Assistida</div>
+              <div class="backend-line token">[SEC] Token de permissão gerado</div>
+              <div class="backend-line anon">[PRIV] Identidade anonimizada para IA</div>
+              <div class="backend-line ready">[GO] Dados liberados para resposta segura</div>
+            </div>
+
+            <p>
+              O backend do secureAR valida o contexto, gera um token temporário de acesso e
+              anonimiza o operador antes de encaminhar dados à IA.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARQUITETURA -->
+    <section id="arquitetura" class="section section-architecture">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">ARQUITETURA DO SISTEMA</p>
+          <h2>Como o secureAR protege o fluxo de ponta a ponta</h2>
+          <p>
+            O secureAR atua como uma camada inteligente de segurança entre o operador,
+            o dispositivo, o backend e os sistemas de inteligência artificial.
+          </p>
+        </div>
+
+        <div class="architecture-grid">
+          <div class="arch-card">
+            <div class="arch-icon">◉</div>
+            <h3>Smart Glass</h3>
+            <p>Captura o contexto visual do equipamento e inicia a sessão do operador em campo.</p>
+          </div>
+
+          <div class="arch-connector">→</div>
+
+          <div class="arch-card">
+            <div class="arch-icon">▣</div>
+            <h3>secureAR APK</h3>
+            <p>Executa autenticação, solicita permissões e controla a exibição de dados no dispositivo.</p>
+          </div>
+
+          <div class="arch-connector">→</div>
+
+          <div class="arch-card">
+            <div class="arch-icon">⌁</div>
+            <h3>Backend Seguro</h3>
+            <p>Valida identidade, equipamento, permissões e gera token temporário de acesso.</p>
+          </div>
+
+          <div class="arch-connector">→</div>
+
+          <div class="arch-card">
+            <div class="arch-icon">△</div>
+            <h3>IA Industrial</h3>
+            <p>Recebe contexto protegido e responde apenas com informações compatíveis com a permissão liberada.</p>
+          </div>
+        </div>
+
+        <div class="architecture-details">
+          <div class="architecture-panel">
+            <h3>Camadas de proteção</h3>
+            <ul>
+              <li>Autenticação do operador</li>
+              <li>Validação do dispositivo</li>
+              <li>Reconhecimento do equipamento</li>
+              <li>Controle de acesso por perfil</li>
+              <li>Tokenização da sessão</li>
+              <li>Anonimização antes da IA</li>
+            </ul>
+          </div>
+
+          <div class="architecture-panel">
+            <h3>Resultado</h3>
+            <ul>
+              <li>Menor risco de acesso indevido</li>
+              <li>Mais controle sobre dados críticos</li>
+              <li>Uso seguro da IA em campo</li>
+              <li>Melhor rastreabilidade da operação</li>
+              <li>Proteção contextual da informação</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOCKUPS -->
+    <section class="section section-mockup">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">MOCKUPS DO PRODUTO</p>
+          <h2>Experiência visual do secureAR</h2>
+          <p>
+            Uma apresentação do ecossistema da solução, mostrando o aplicativo, o smart glass
+            e a interface protegida em operação.
+          </p>
+        </div>
+
+        <div class="mockup-grid">
+          <div class="phone-mockup">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-header">secureAR Mobile</div>
+
+              <div class="app-card">
+                <small>Status</small>
+                <strong>Usuário autenticado</strong>
+              </div>
+
+              <div class="app-card">
+                <small>Dispositivo</small>
+                <strong>Smart Glass conectado</strong>
+              </div>
+
+              <div class="app-card">
+                <small>Token</small>
+                <strong>Gerado com sucesso</strong>
+              </div>
+
+              <button type="button" class="app-btn">Liberar sessão segura</button>
+            </div>
+          </div>
+
+          <div class="glasses-mockup">
+	  	<img src="oculos-hud.png" alt="Interface secureAR no smart glass" />
+
+	  	<div class="image-overlay">
+	  	  <span>Simulação da interface secureAR</span>
+	  	</div>
+
+          </div>
+
+          <div class="apk-card">
+            <div class="apk-badge">APK</div>
+            <h3>secureAR</h3>
+            <p>
+              Aplicativo de segurança responsável por autenticar, validar permissões e proteger
+              o fluxo antes da IA responder ao operador.
+            </p>
+
+            <div class="apk-tags">
+              <span>Auth</span>
+              <span>Token</span>
+              <span>Edge</span>
+              <span>IA Segura</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BACKEND -->
+    <section id="backend" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">CAMADA DE SEGURANÇA</p>
+          <h2>Da autenticação até a IA, com proteção em cada etapa</h2>
+          <p>
+            O secureAR não substitui o sistema de IA. Ele funciona como uma camada de proteção
+            entre o operador, o smart glass e a inteligência industrial.
+          </p>
+        </div>
+
+        <div class="flow-diagram">
+          <div class="flow-box">
+            <span class="flow-title">1. Smart Glass</span>
+            <p>Captura o contexto visual do equipamento em campo.</p>
+          </div>
+
+          <div class="flow-arrow">→</div>
+
+          <div class="flow-box">
+            <span class="flow-title">2. secureAR APK</span>
+            <p>Solicita autenticação e valida o operador no dispositivo.</p>
+          </div>
+
+          <div class="flow-arrow">→</div>
+
+          <div class="flow-box">
+            <span class="flow-title">3. Backend seguro</span>
+            <p>Identifica, valida permissões e gera token de acesso.</p>
+          </div>
+
+          <div class="flow-arrow">→</div>
+
+          <div class="flow-box">
+            <span class="flow-title">4. Anonimização</span>
+            <p>Protege a identidade antes do envio ao sistema de IA.</p>
+          </div>
+
+          <div class="flow-arrow">→</div>
+
+          <div class="flow-box">
+            <span class="flow-title">5. IA Industrial</span>
+            <p>Retorna apenas a análise liberada para aquele contexto.</p>
+          </div>
+        </div>
+
+        <div class="backend-panels">
+          <div class="backend-panel">
+            <h3>O que o backend faz</h3>
+            <ul>
+              <li>Autentica o usuário</li>
+              <li>Confirma o equipamento visualizado</li>
+              <li>Consulta o perfil e as permissões</li>
+              <li>Gera um token temporário de autorização</li>
+              <li>Oculta ou anonimiza dados sensíveis antes da IA</li>
+            </ul>
+          </div>
+
+          <div class="backend-panel">
+            <h3>O que chega para a IA</h3>
+            <ul>
+              <li>Contexto operacional permitido</li>
+              <li>Dados técnicos do equipamento</li>
+              <li>Nível de acesso do usuário</li>
+              <li>Identidade protegida ou anonimizada</li>
+              <li>Solicitação segura para resposta contextual</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">VANTAGENS ESTRATÉGICAS</p>
+          <h2>Diferenciais</h2>
+          <p>
+            Desenvolvido para operações industriais que exigem segurança, rastreabilidade,
+            controle de acesso e suporte inteligente em campo.
+          </p>
+        </div>
+
+        <div class="features-grid four-cols">
+          <article class="feature-card">
+            <div class="feature-icon">▣</div>
+            <h3>Controle de acesso por nível</h3>
+            <p>Liberação de dados conforme função, perfil e permissão operacional do usuário.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">◉</div>
+            <h3>Autenticação em tempo real</h3>
+            <p>Validação dinâmica antes da exibição de informações críticas no smart glass.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">△</div>
+            <h3>Integração com IA industrial</h3>
+            <p>Atua como intermediário seguro entre o operador e os sistemas inteligentes.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⌁</div>
+            <h3>Segurança em campo (edge AAA validation computing)</h3>
+            <p>Processamento próximo da operação, com mais velocidade e proteção contextual.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXEMPLO -->
+    <section class="section">
+      <div class="container example-layout">
+        <div class="example-text">
+          <div class="section-heading left">
+            <p class="section-tag">CENÁRIO DE APLICAÇÃO</p>
+            <h2>Exemplo de uso</h2>
+            <p>
+              Em uma plataforma industrial, o operador aponta o smart glass para uma perfuratriz
+              e o secureAR controla o que pode ou não ser mostrado.
+            </p>
+          </div>
+
+          <div class="example-list">
+            <div class="example-item">
+              <span>Equipamento</span>
+              <strong>Perfuratriz</strong>
+            </div>
+
+            <div class="example-item">
+              <span>Dados exibidos</span>
+              <strong>Fluido 56%, desgaste 48%</strong>
+            </div>
+
+            <div class="example-item">
+              <span>Opções liberadas</span>
+              <strong>Diagnóstico, previsão de troca e tempo de vida útil</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="example-panel">
+          <div class="panel-header">
+            <span class="panel-label">secureAR interface</span>
+            <span class="panel-status">ONLINE</span>
+          </div>
+
+          <div class="panel-body">
+            <div class="panel-equipment">
+              <small>Equipamento analisado</small>
+              <h3>Perfuratriz</h3>
+            </div>
+
+            <div class="data-grid">
+              <div class="data-box">
+                <span>Fluido</span>
+                <strong id="fluidValue">56%</strong>
+              </div>
+
+              <div class="data-box">
+                <span>Desgaste</span>
+                <strong id="wearValue">48%</strong>
+              </div>
+            </div>
+
+            <div class="panel-actions">
+              <button type="button" class="action-btn active">Diagnóstico</button>
+              <button type="button" class="action-btn">Previsão de troca</button>
+              <button type="button" class="action-btn">Tempo de vida útil</button>
+            </div>
+
+            <div class="panel-result" id="panelResult">
+              Diagnóstico autorizado: operação estável. Monitorar desgaste e manter inspeção programada.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="section cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <p class="section-tag">PRONTO PARA EVOLUIR A SEGURANÇA OPERACIONAL?</p>
+          <h2>Proteja o acesso à inteligência da sua operação</h2>
+          <p>
+            Leve autenticação, validação contextual, tokenização e anonimização para o uso
+            de IA em smart glasses industriais.
+          </p>
+          <a href="#" class="btn btn-primary">Saiba mais</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+  <div class="container footer-content footer-custom">
+    <p><strong>Guardiões Digitais</strong></p>
+    <p>Desafio de Cybersegurança do Grand Prix de Inovação SENAI</p>
+    <p>Alec Lima, Caio Querino, Gabriel Leão, Ricardo Gomes</p>
+    <p>Orientação Anthony Freitas - SENAI Maracanã/RJ</p>
+    <p>© 2026 secureAR. Segurança para ambientes industriais conectados.</p>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
